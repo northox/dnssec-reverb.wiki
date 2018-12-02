@@ -16,3 +16,23 @@ mantor.org's next KSK = Kmantor.org.+013+01769
 mantor.org.     3600    IN      DS      1769 13 2 b6c2e0255b736d57f661c6389dfb99dc16db4d51e739c12ae303b210cded734b
 mantor.org's ZSK = Kmantor.org.+013+59893
 ```
+
+Add to registrar
+
+```
+# dnssec-reverb -s ksk-roll mantor.org
+mantor.org 's KSK: valid -> removed: Kmantor.org.+013+31823
+mantor.org 's KSK: next  -> current: Kmantor.org.+013+01769
+mantor.org's KSK = Kmantor.org.+013+01769
+mantor.org.     3600    IN      DS      1769 13 2 b6c2e0255b736d57f661c6389dfb99dc16db4d51e739c12ae303b210cded734b
+mantor.org's ZSK = Kmantor.org.+013+59893
+signzone returns 0
+zone mantor.org is ok
+ok
+ok
+
+# dnssec-reverb status mantor.org      
+mantor.org's KSK = Kmantor.org.+013+01769
+mantor.org.     3600    IN      DS      1769 13 2 b6c2e0255b736d57f661c6389dfb99dc16db4d51e739c12ae303b210cded734b
+mantor.org's ZSK = Kmantor.org.+013+59893
+```
